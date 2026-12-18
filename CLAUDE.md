@@ -16,4 +16,4 @@ Règles générales : skill `appli-iphone` (sur le Mac, absent de ce PC) ; ici c
 - `js/store.js` : données + calculs (testables seuls). `js/app.js` : écrans + séance. `js/sound.js` : sons. `js/update.js` : bandeau de mise à jour.
 - `tests/base_test.js` : `node tests/base_test.js` (pas de Node sur le PC SNM : lancer sur le Mac).
 - `docs/SUIVI.md` avancement · `docs/DECISIONS.md` décisions · `docs/QUESTIONS.md` à vérifier · `docs/VERIFS.md` contrôles avant publication.
-- En ligne : https://9arto.github.io/coherence-cardiaque/ (dépôt `9arto/coherence-cardiaque`, branche `main`, racine).
+- En ligne : https://9arto.github.io/Coherence/ (dépôt `9arto/Coherence`, branche `main`, racine).

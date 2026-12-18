@@ -1,7 +1,7 @@
 /* Cohérence — mode hors-ligne et mises à jour.
    À CHAQUE PUBLICATION : augmenter VERSION (et App.VERSION dans js/app.js),
    et ajouter tout nouveau fichier à la liste FILES. */
-const VERSION = 'coherence-v1.1.0';
+const VERSION = 'coherence-v1.1.1';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/style.css',
   'js/theme.js', 'js/icons.js', 'js/store.js', 'js/sound.js', 'js/update.js', 'js/app.js',
