@@ -1,6 +1,9 @@
 # Suivi
 
-## 2026-12-18 — version 1.1.0 (local, pas encore publiée)
+## 2026-12-18 — version 1.1.1
+- Dépôt renommé `9arto/Coherence`, liens mis à jour (agenda, README, CLAUDE.md). Nouvelle adresse vérifiée en ligne.
+
+## 2026-12-18 — version 1.1.0 (publiée, vérifiée en ligne)
 - Séance qui continue si on quitte l'appli (sons programmés d'avance). Interface refaite, plus épurée.
 - Testé sur PC (390×844, 375×667, sombre et clair) : accueil, fenêtre de réglages, séance, pause/reprise (sons annulés puis reprogrammés), retour dans l'appli sans pause, fin + ressenti, Suivi, Réglages. Copie de la 1.0.0 : `sauvegardes/v1.0.0_2026-12-18/`.
 - À vérifier sur iPhone : sons écran verrouillé (dépend d'iOS).
