@@ -2,7 +2,7 @@
    Boutons : data-act="<action>" (+ data-v) → App.actions[...] (jamais onclick : la CSP le bloque).
    Pas de style="…" dans le HTML : les tailles calculées sont posées en JS après coup (el.style). */
 window.App = window.App || {};
-App.VERSION = '1.1.0';
+App.VERSION = '1.1.1';
 App.actions = App.actions || {};
 
 (() => {

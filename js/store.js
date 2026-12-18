@@ -85,7 +85,7 @@
     const ev = times.map((t, i) => [
       'BEGIN:VEVENT', 'UID:coherence-' + d + '-' + i + '@9arto.github.io', 'DTSTAMP:' + stamp,
       'DTSTART:' + d + 'T' + t.replace(':', '') + '00', 'DURATION:PT5M', 'RRULE:FREQ=DAILY',
-      'SUMMARY:Cohérence cardiaque (5 min)', 'DESCRIPTION:https://9arto.github.io/coherence-cardiaque/',
+      'SUMMARY:Cohérence cardiaque (5 min)', 'DESCRIPTION:https://9arto.github.io/Coherence/',
       'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Cohérence cardiaque', 'TRIGGER:PT0M', 'END:VALARM', 'END:VEVENT'
     ].join('\r\n'));
     return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Coherence//FR', 'CALSCALE:GREGORIAN'].concat(ev, ['END:VCALENDAR']).join('\r\n') + '\r\n';
