@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <!-- Sécurité (CSP) : seuls les fichiers de l'appli peuvent s'exécuter. Aucun script ni style écrit dans le HTML,
+       aucun onclick="…" : les boutons utilisent data-act (voir js/app.js). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cohérence cardiaque</title>
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0B1220" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F3F7FC" media="(prefers-color-scheme: light)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Cohérence">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Thème juste après le CSS : pas de flash de couleur au démarrage. -->
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <main class="container" id="main"></main>
+  <nav class="tabbar" id="tabbar" aria-label="Onglets"></nav>
+  <div id="sheetBackdrop" class="sheet-backdrop">
+    <div class="sheet-panel" role="dialog" aria-modal="true"></div>
+  </div>
+  <!-- Ordre : icônes → données → son → mise à jour → écrans et démarrage. -->
+  <script src="js/icons.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/update.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
